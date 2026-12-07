@@ -1,0 +1,11 @@
+{
+  "name": "token-optimizer-local",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "bin": {"token-optimizer": "dist/cli.js"},
+  "scripts": {"build": "tsc", "test": "npm run build && node --test tests/*.test.mjs", "lint": "eslint src tests", "start": "node dist/cli.js"},
+  "dependencies": {"js-tiktoken": "1.0.21"},
+  "devDependencies": {"@eslint/js": "^9.39.0", "@types/node": "^22.0.0", "eslint": "^9.39.0", "typescript": "^5.8.3", "typescript-eslint": "^8.0.0"}
+}

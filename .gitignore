@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.env*
+coverage/
+# Original single-file prototype remains local; it bundles third-party assets.
+reference/Token_Optimizer.html
